@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Artistic Tile Installation - Mobilization Intake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>Artistic Tile Installation</h1>
+    <h2>Mobilization & Quantity Review Intake</h2>
+
+    <div id="stepIndicator">Step 1 of 26</div>
+
+    <form id="intakeForm">
+      <!-- STEP 1 -->
+      <div class="step active">
+        <label for="projectName">What is the project name?</label>
+        <input type="text" id="projectName" name="projectName"
+               data-required="true"
+               data-label="Project name">
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step">
+        <label for="asanaId">What is the Asana project link or ID?</label>
+        <input type="text" id="asanaId" name="asanaId"
+               data-required="true"
+               data-label="Asana project link or ID">
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step">
+        <label for="clientName">What is the client or company name?</label>
+        <input type="text" id="clientName" name="clientName"
+               data-required="true"
+               data-label="Client or company name">
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="step">
+        <label for="salesperson">What is the salesperson name?</label>
+        <input type="text" id="salesperson" name="salesperson"
+               data-required="true"
+               data-label="Salesperson name">
+      </div>
+
+      <!-- STEP 5 -->
+      <div class="step">
+        <label for="completedBy">What is your name?</label>
+        <input type="text" id="completedBy" name="completedBy"
+               data-required="true"
+               data-label="Form completed by">
+      </div>
+
+      <!-- STEP 6 -->
+      <div class="step">
+        <label for="role">What is your role? (Estimator, Finance, On-Site Manager, etc.)</label>
+        <input type="text" id="role" name="role"
+               data-required="true"
+               data-label="Role">
+      </div>
+
+      <!-- STEP 7: Final Sales Order -->
+      <div class="step">
+        <p>Has the Final Sales Order from Tiles been received and attached in Asana?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="finalSalesOrder" value="Yes"
+                   data-required="true"
+                   data-label="Final Sales Order from Tiles received and attached">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="finalSalesOrder" value="No"
+                   data-required="true"
+                   data-label="Final Sales Order from Tiles received and attached">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 8: Final Sales Order explanation -->
+      <div class="step">
+        <label for="finalSalesOrderExplanation">
+          If you answered "No" above, explain what is missing or pending.
+          If "Yes", write "Not applicable".
+        </label>
+        <textarea id="finalSalesOrderExplanation" name="finalSalesOrderExplanation"
+                  data-required="true"
+                  data-label="Final Sales Order notes"></textarea>
+      </div>
+
+      <!-- STEP 9: Approved Estimate & Scope -->
+      <div class="step">
+        <p>Is the approved Estimate and Scope of Work attached in Asana?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="approvedEstimate" value="Yes"
+                   data-required="true"
+                   data-label="Approved Estimate and Scope of Work attached">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="approvedEstimate" value="No"
+                   data-required="true"
+                   data-label="Approved Estimate and Scope of Work attached">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 10: Approved Estimate explanation -->
+      <div class="step">
+        <label for="approvedEstimateExplanation">
+          If you answered "No" above, explain what is missing or pending.
+          If "Yes", write "Not applicable".
+        </label>
+        <textarea id="approvedEstimateExplanation" name="approvedEstimateExplanation"
+                  data-required="true"
+                  data-label="Approved Estimate notes"></textarea>
+      </div>
+
+      <!-- STEP 11: Designer Plan / Spec Book -->
+      <div class="step">
+        <p>Is the Designer Plan or Spec Book (if applicable) received and attached in Asana?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="specBook" value="Yes"
+                   data-required="true"
+                   data-label="Designer Plan or Spec Book attached">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="specBook" value="No"
+                   data-required="true"
+                   data-label="Designer Plan or Spec Book attached">
+            No
+          </label>
+          <label>
+            <input type="radio" name="specBook" value="Not applicable"
+                   data-required="true"
+                   data-label="Designer Plan or Spec Book attached">
+            Not applicable
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 12: Spec Book explanation -->
+      <div class="step">
+        <label for="specBookExplanation">
+          If you answered "No", explain what is missing or pending.
+          If "Yes" or "Not applicable", write a short note.
+        </label>
+        <textarea id="specBookExplanation" name="specBookExplanation"
+                  data-required="true"
+                  data-label="Designer Plan / Spec Book notes"></textarea>
+      </div>
+
+      <!-- STEP 13: Insurance -->
+      <div class="step">
+        <p>Has insurance been confirmed and approved by Finance for this project?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="insurance" value="Yes"
+                   data-required="true"
+                   data-label="Insurance confirmed and approved">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="insurance" value="No"
+                   data-required="true"
+                   data-label="Insurance confirmed and approved">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 14: Insurance explanation -->
+      <div class="step">
+        <label for="insuranceExplanation">
+          If you answered "No", explain what is missing or pending.
+          If "Yes", write "Insurance approved".
+        </label>
+        <textarea id="insuranceExplanation" name="insuranceExplanation"
+                  data-required="true"
+                  data-label="Insurance notes"></textarea>
+      </div>
+
+      <!-- STEP 15: Purchase Order for Field Personnel -->
+      <div class="step">
+        <p>Has the approved Purchase Order for Field Personnel been received and attached?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="fieldPO" value="Yes"
+                   data-required="true"
+                   data-label="Approved Purchase Order for Field Personnel received">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="fieldPO" value="No"
+                   data-required="true"
+                   data-label="Approved Purchase Order for Field Personnel received">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 16: PO explanation -->
+      <div class="step">
+        <label for="fieldPOExplanation">
+          If you answered "No", explain what is missing or pending.
+          If "Yes", write "Not applicable" or any extra notes.
+        </label>
+        <textarea id="fieldPOExplanation" name="fieldPOExplanation"
+                  data-required="true"
+                  data-label="Field Purchase Order notes"></textarea>
+      </div>
+
+      <!-- STEP 17: Final quantity check performed -->
+      <div class="step">
+        <p>Has the final quantity check been performed by the Estimator and the On-Site Manager?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="finalQuantityCheck" value="Yes"
+                   data-required="true"
+                   data-label="Final quantity check performed">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="finalQuantityCheck" value="No"
+                   data-required="true"
+                   data-label="Final quantity check performed">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 18: Who and when -->
+      <div class="step">
+        <label for="quantityCheckDetails">
+          Write who did the quantity check (Estimator and On-Site Manager names) and the date it was done.
+        </label>
+        <textarea id="quantityCheckDetails" name="quantityCheckDetails"
+                  data-required="true"
+                  data-label="Quantity check details"></textarea>
+      </div>
+
+      <!-- STEP 19: Discrepancies -->
+      <div class="step">
+        <p>Were any quantity discrepancies found?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="discrepancies" value="Yes"
+                   data-required="true"
+                   data-label="Quantity discrepancies found">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="discrepancies" value="No"
+                   data-required="true"
+                   data-label="Quantity discrepancies found">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 20: Discrepancy details -->
+      <div class="step">
+        <label for="discrepancyDetails">
+          If "Yes", describe the discrepancies and how they will be handled.
+          If "No", write "No discrepancies".
+        </label>
+        <textarea id="discrepancyDetails" name="discrepancyDetails"
+                  data-required="true"
+                  data-label="Quantity discrepancy notes"></textarea>
+      </div>
+
+      <!-- STEP 21: Quantity Review Log -->
+      <div class="step">
+        <p>Has the Quantity Review Log been updated for this project?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="quantityReviewLog" value="Yes"
+                   data-required="true"
+                   data-label="Quantity Review Log updated">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="quantityReviewLog" value="No"
+                   data-required="true"
+                   data-label="Quantity Review Log updated">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 22: Quantity Review Log notes -->
+      <div class="step">
+        <label for="quantityReviewLogNotes">
+          If "No", explain what is missing or when it will be updated.
+          If "Yes", write "Log updated".
+        </label>
+        <textarea id="quantityReviewLogNotes" name="quantityReviewLogNotes"
+                  data-required="true"
+                  data-label="Quantity Review Log notes"></textarea>
+      </div>
+
+      <!-- STEP 23: Asana status -->
+      <div class="step">
+        <p>Has the Asana status been changed to "Approved for Mobilization"?</p>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="asanaStatus" value="Yes"
+                   data-required="true"
+                   data-label="Asana status 'Approved for Mobilization'">
+            Yes
+          </label>
+          <label>
+            <input type="radio" name="asanaStatus" value="No"
+                   data-required="true"
+                   data-label="Asana status 'Approved for Mobilization'">
+            No
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 24: Asana status notes -->
+      <div class="step">
+        <label for="asanaStatusNotes">
+          If "No", explain what is missing or who must update the status.
+          If "Yes", you can paste the exact Asana task link here.
+        </label>
+        <textarea id="asanaStatusNotes" name="asanaStatusNotes"
+                  data-required="true"
+                  data-label="Asana status notes"></textarea>
+      </div>
+
+      <!-- STEP 25: Additional notes -->
+      <div class="step">
+        <label for="additionalNotes">
+          Any additional notes for Finance, Estimator, or Field team?
+        </label>
+        <textarea id="additionalNotes" name="additionalNotes"
+                  data-required="true"
+                  data-label="Additional notes"></textarea>
+      </div>
+
+      <!-- STEP 26: Summary -->
+      <div class="step" id="summaryStep">
+        <h3>Summary</h3>
+        <p>Copy the text below into Asana or an email.</p>
+        <textarea id="summaryOutput" readonly></textarea>
+        <button type="button" id="copyButton">Copy to clipboard</button>
+      </div>
+    </form>
+
+    <div id="errorMessage" class="error hidden"></div>
+
+    <div class="navigation">
+      <button type="button" id="prevBtn">Back</button>
+      <button type="button" id="nextBtn">Next</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

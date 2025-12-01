@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f5f7;
+}
+
+.app-container {
+  max-width: 650px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px 28px 32px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 6px;
+  font-size: 18px;
+  text-align: center;
+  color: #555;
+}
+
+#stepIndicator {
+  margin-top: 16px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  text-align: center;
+  color: #666;
+}
+
+form {
+  margin-top: 10px;
+}
+
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.radio-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 400;
+}
+
+.radio-group input[type="radio"] {
+  margin-right: 6px;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#prevBtn {
+  background: #e0e0e0;
+}
+
+#nextBtn {
+  background: #007bff;
+  color: #ffffff;
+}
+
+#copyButton {
+  margin-top: 10px;
+  background: #28a745;
+  color: #ffffff;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  margin-top: 12px;
+  color: #b00020;
+  font-size: 13px;
+}
+
+.hidden {
+  display: none;
+}
+
+#summaryOutput {
+  margin-top: 8px;
+  font-size: 13px;
+}
